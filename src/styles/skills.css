@@ -1,0 +1,56 @@
+.skills__groups {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.skills__group-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.skills__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-card {
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-card__name {
+  font-size: 14px;
+  color: var(--text-primary);
+}
+
+.skill-card__level {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 100px;
+}
+
+.skill-card__level--comfortable {
+  background: rgba(94, 234, 212, 0.12);
+  color: var(--accent);
+}
+
+.skill-card__level--working {
+  background: rgba(201, 166, 107, 0.14);
+  color: var(--accent-secondary);
+}
+
+.skill-card__level--learning {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-muted);
+}

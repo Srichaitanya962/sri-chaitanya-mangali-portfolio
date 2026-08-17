@@ -1,0 +1,41 @@
+.beyond-code__wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 32px 36px;
+}
+
+.beyond-code__left {
+  max-width: 360px;
+}
+
+.beyond-code__left h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.beyond-code__left p {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+.beyond-code__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.beyond-code__tags span {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-secondary);
+  border: 1px solid rgba(201, 166, 107, 0.25);
+  background: rgba(201, 166, 107, 0.06);
+  padding: 8px 14px;
+  border-radius: 100px;
+}

@@ -1,0 +1,39 @@
+.contact__wrap {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.contact__wrap .section-sub {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact__sub {
+  margin-bottom: 40px;
+}
+
+.contact__links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.contact__link {
+  padding: 16px 26px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact__link-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
